@@ -1,0 +1,1529 @@
+[2025-11-04 08:05:14] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-04 13:23:27","transaction_status":"settlement","transaction_id":"31cb2035-40f4-4a3f-8665-db1e26237b0b","status_message":"midtrans payment notification","status_code":"200","signature_key":"42fa0b0576c4568d8da354f3f5439812c8efdde6edd5038fcbc58ecd3007585104a9ac04da356aab18c952b45c80ed0d642a8e1ee8199fe2faf162a58b444a43","shopeepay_reference_number":"898240490271103469","settlement_time":"2025-11-04 13:23:53","reference_id":"QR17622374080086GDNtdXwl8","payment_type":"qris","order_id":"33","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-04 13:38:27","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-04 13:23:27
+    [transaction_status] => settlement
+    [transaction_id] => 31cb2035-40f4-4a3f-8665-db1e26237b0b
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 42fa0b0576c4568d8da354f3f5439812c8efdde6edd5038fcbc58ecd3007585104a9ac04da356aab18c952b45c80ed0d642a8e1ee8199fe2faf162a58b444a43
+    [shopeepay_reference_number] => 898240490271103469
+    [settlement_time] => 2025-11-04 13:23:53
+    [reference_id] => QR17622374080086GDNtdXwl8
+    [payment_type] => qris
+    [order_id] => 33
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-04 13:38:27
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Extracted Variables
+Array
+(
+    [order_id] => 33
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-04 13:23:53
+    [date_only] => 2025-11-04
+)
+
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Pembayaran inserted, ID: 23
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-04 08:05:14] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-04 20:26:58","transaction_status":"pending","transaction_id":"54179a28-481b-4fea-a4e3-c14cdcc2ebf1","status_message":"midtrans payment notification","status_code":"201","signature_key":"bfc9760b9e98b3a4494abd629d56d51b35796aff76fb0f1cb1e1d7b7dff51d2470b2b15153df4b989d041f9710d03b2ad32fb798637099ed225bd5d3ce91db66","reference_id":"QR1762262818554DPpyjpv7gY","payment_type":"qris","order_id":"35","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-04 20:41:58","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-04 20:26:58
+    [transaction_status] => pending
+    [transaction_id] => 54179a28-481b-4fea-a4e3-c14cdcc2ebf1
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => bfc9760b9e98b3a4494abd629d56d51b35796aff76fb0f1cb1e1d7b7dff51d2470b2b15153df4b989d041f9710d03b2ad32fb798637099ed225bd5d3ce91db66
+    [reference_id] => QR1762262818554DPpyjpv7gY
+    [payment_type] => qris
+    [order_id] => 35
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-04 20:41:58
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Extracted Variables
+Array
+(
+    [order_id] => 35
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-04 14:27:01
+    [date_only] => 2025-11-04
+)
+
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:01] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-04 20:26:58","transaction_status":"settlement","transaction_id":"54179a28-481b-4fea-a4e3-c14cdcc2ebf1","status_message":"midtrans payment notification","status_code":"200","signature_key":"1efed2f7b484254ae3925732c690f79be14f20bafedff6825e3cc50e1aebb361135147681c2484da9cec1494353fa848a6a2d801f3a361d4fd69c50e4b976cf8","shopeepay_reference_number":"135540257452240586","settlement_time":"2025-11-04 20:27:31","reference_id":"QR1762262818554DPpyjpv7gY","payment_type":"qris","order_id":"35","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-04 20:41:58","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-04 20:26:58
+    [transaction_status] => settlement
+    [transaction_id] => 54179a28-481b-4fea-a4e3-c14cdcc2ebf1
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 1efed2f7b484254ae3925732c690f79be14f20bafedff6825e3cc50e1aebb361135147681c2484da9cec1494353fa848a6a2d801f3a361d4fd69c50e4b976cf8
+    [shopeepay_reference_number] => 135540257452240586
+    [settlement_time] => 2025-11-04 20:27:31
+    [reference_id] => QR1762262818554DPpyjpv7gY
+    [payment_type] => qris
+    [order_id] => 35
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-04 20:41:58
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Extracted Variables
+Array
+(
+    [order_id] => 35
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-04 20:27:31
+    [date_only] => 2025-11-04
+)
+
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Pembayaran inserted, ID: 24
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-04 14:27:33] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-06 19:28:31","transaction_status":"pending","transaction_id":"91bfb54a-844a-496a-ace3-b09a1559612c","status_message":"midtrans payment notification","status_code":"201","signature_key":"57cc40d02e09dcb604a64a33dcecfe6a9148ba90ff30f0f6c1efe1786eea68afba0c8d74d8a728891d6c5a3bcf11a0434730dea1dbc44d6b3eb30185c5f6f5a8","reference_id":"QR1762432111709jwQmPQ7gGl","payment_type":"qris","order_id":"36","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-06 19:43:31","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-06 19:28:31
+    [transaction_status] => pending
+    [transaction_id] => 91bfb54a-844a-496a-ace3-b09a1559612c
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 57cc40d02e09dcb604a64a33dcecfe6a9148ba90ff30f0f6c1efe1786eea68afba0c8d74d8a728891d6c5a3bcf11a0434730dea1dbc44d6b3eb30185c5f6f5a8
+    [reference_id] => QR1762432111709jwQmPQ7gGl
+    [payment_type] => qris
+    [order_id] => 36
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-06 19:43:31
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Extracted Variables
+Array
+(
+    [order_id] => 36
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-06 13:28:32
+    [date_only] => 2025-11-06
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:32] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-06 19:28:31","transaction_status":"settlement","transaction_id":"91bfb54a-844a-496a-ace3-b09a1559612c","status_message":"midtrans payment notification","status_code":"200","signature_key":"14783ec86aade2e8cf19122e6e67bfc2b75d392f48c13bda3be7031059825e5268b933334a0dfcd4118cb84540e1bac1f2fa5b241f124161ea4c53d14dbc54f8","shopeepay_reference_number":"093950598310416728","settlement_time":"2025-11-06 19:28:48","reference_id":"QR1762432111709jwQmPQ7gGl","payment_type":"qris","order_id":"36","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-06 19:43:31","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-06 19:28:31
+    [transaction_status] => settlement
+    [transaction_id] => 91bfb54a-844a-496a-ace3-b09a1559612c
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 14783ec86aade2e8cf19122e6e67bfc2b75d392f48c13bda3be7031059825e5268b933334a0dfcd4118cb84540e1bac1f2fa5b241f124161ea4c53d14dbc54f8
+    [shopeepay_reference_number] => 093950598310416728
+    [settlement_time] => 2025-11-06 19:28:48
+    [reference_id] => QR1762432111709jwQmPQ7gGl
+    [payment_type] => qris
+    [order_id] => 36
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-06 19:43:31
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Extracted Variables
+Array
+(
+    [order_id] => 36
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-06 19:28:48
+    [date_only] => 2025-11-06
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Pembayaran inserted, ID: 25
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-06 13:28:49] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-06 21:43:02","transaction_status":"pending","transaction_id":"6dcb936e-35f6-4a73-91e5-cb7dab5ee3ef","status_message":"midtrans payment notification","status_code":"201","signature_key":"0fe743f267d0523d9a3bce38d2cf47092c9d039f6c7abf96e083312c57e957ad1c1346b49808d8ad02280be086d60d13065f73eba6f01bc68ee7dc0d2f447fca","reference_id":"QR1762440182823NhIczix5UR","payment_type":"qris","order_id":"37","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-06 21:58:02","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-06 21:43:02
+    [transaction_status] => pending
+    [transaction_id] => 6dcb936e-35f6-4a73-91e5-cb7dab5ee3ef
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 0fe743f267d0523d9a3bce38d2cf47092c9d039f6c7abf96e083312c57e957ad1c1346b49808d8ad02280be086d60d13065f73eba6f01bc68ee7dc0d2f447fca
+    [reference_id] => QR1762440182823NhIczix5UR
+    [payment_type] => qris
+    [order_id] => 37
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-06 21:58:02
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Extracted Variables
+Array
+(
+    [order_id] => 37
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-06 15:43:04
+    [date_only] => 2025-11-06
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:04] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-06 21:43:02","transaction_status":"settlement","transaction_id":"6dcb936e-35f6-4a73-91e5-cb7dab5ee3ef","status_message":"midtrans payment notification","status_code":"200","signature_key":"60ea692970b89127e1274744ef15ec4cfb81faa8125d62e7b31dea6af2887b911e098260be8ddb28854b053c3571044c883d5f5fa2e55deabd1c51d4ac5f67da","shopeepay_reference_number":"623315061078957007","settlement_time":"2025-11-06 21:43:26","reference_id":"QR1762440182823NhIczix5UR","payment_type":"qris","order_id":"37","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-06 21:58:02","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-06 21:43:02
+    [transaction_status] => settlement
+    [transaction_id] => 6dcb936e-35f6-4a73-91e5-cb7dab5ee3ef
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 60ea692970b89127e1274744ef15ec4cfb81faa8125d62e7b31dea6af2887b911e098260be8ddb28854b053c3571044c883d5f5fa2e55deabd1c51d4ac5f67da
+    [shopeepay_reference_number] => 623315061078957007
+    [settlement_time] => 2025-11-06 21:43:26
+    [reference_id] => QR1762440182823NhIczix5UR
+    [payment_type] => qris
+    [order_id] => 37
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-06 21:58:02
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Extracted Variables
+Array
+(
+    [order_id] => 37
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-06 21:43:26
+    [date_only] => 2025-11-06
+)
+
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Pembayaran inserted, ID: 26
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-06 15:43:28] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-07 09:20:21","transaction_status":"pending","transaction_id":"cd2ca083-ce7f-4734-b818-fe91faa09e43","status_message":"midtrans payment notification","status_code":"201","signature_key":"951f68c88468e44fd405a5d87136353e924d543bbef46bb47febed5a8bd889f27a3985300c1f1df57970122dcdb4d143ed8f45f44c3b15692b9b6da496ab05f1","reference_id":"QR1762482021592Y5GIDdk0g9","payment_type":"qris","order_id":"38","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-07 09:35:21","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-07 09:20:21
+    [transaction_status] => pending
+    [transaction_id] => cd2ca083-ce7f-4734-b818-fe91faa09e43
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 951f68c88468e44fd405a5d87136353e924d543bbef46bb47febed5a8bd889f27a3985300c1f1df57970122dcdb4d143ed8f45f44c3b15692b9b6da496ab05f1
+    [reference_id] => QR1762482021592Y5GIDdk0g9
+    [payment_type] => qris
+    [order_id] => 38
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-07 09:35:21
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Extracted Variables
+Array
+(
+    [order_id] => 38
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-07 03:20:23
+    [date_only] => 2025-11-07
+)
+
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-07 03:20:23] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-07 09:30:45","transaction_status":"pending","transaction_id":"65e91dc7-7324-40ad-8f36-c7c1347b59d2","status_message":"midtrans payment notification","status_code":"201","signature_key":"1b88de856fe71506a9d2e33989c1acf82ae6ac0e5bbe691d3db71cf8454ce7c992725889e10d8f7d90d28500ad7a567b6cd4187c2f2a38d2aa93db334a21999e","reference_id":"QR1762482646031f3abkdgjPm","payment_type":"qris","order_id":"40","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-07 09:45:45","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-07 09:30:45
+    [transaction_status] => pending
+    [transaction_id] => 65e91dc7-7324-40ad-8f36-c7c1347b59d2
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 1b88de856fe71506a9d2e33989c1acf82ae6ac0e5bbe691d3db71cf8454ce7c992725889e10d8f7d90d28500ad7a567b6cd4187c2f2a38d2aa93db334a21999e
+    [reference_id] => QR1762482646031f3abkdgjPm
+    [payment_type] => qris
+    [order_id] => 40
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-07 09:45:45
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Extracted Variables
+Array
+(
+    [order_id] => 40
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-07 03:30:47
+    [date_only] => 2025-11-07
+)
+
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-07 03:30:47] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-07 09:30:45","transaction_status":"settlement","transaction_id":"65e91dc7-7324-40ad-8f36-c7c1347b59d2","status_message":"midtrans payment notification","status_code":"200","signature_key":"644ea28c3dcfe6b2eff3f1eec5409c0bd942af0b22a13fe6caaa69558f7fb985bc62b86192aae9a5a4c545fb1f26da6f56e009b5ee9a4c1896d54acdf129fbc4","shopeepay_reference_number":"958051369758997742","settlement_time":"2025-11-07 09:31:05","reference_id":"QR1762482646031f3abkdgjPm","payment_type":"qris","order_id":"40","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-07 09:45:45","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-07 09:30:45
+    [transaction_status] => settlement
+    [transaction_id] => 65e91dc7-7324-40ad-8f36-c7c1347b59d2
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 644ea28c3dcfe6b2eff3f1eec5409c0bd942af0b22a13fe6caaa69558f7fb985bc62b86192aae9a5a4c545fb1f26da6f56e009b5ee9a4c1896d54acdf129fbc4
+    [shopeepay_reference_number] => 958051369758997742
+    [settlement_time] => 2025-11-07 09:31:05
+    [reference_id] => QR1762482646031f3abkdgjPm
+    [payment_type] => qris
+    [order_id] => 40
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-07 09:45:45
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Extracted Variables
+Array
+(
+    [order_id] => 40
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-07 09:31:05
+    [date_only] => 2025-11-07
+)
+
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Pembayaran inserted, ID: 27
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-07 03:31:06] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-13 09:18:19","transaction_status":"pending","transaction_id":"929c0c76-c107-4bab-a7ad-cbfd1005f6f7","status_message":"midtrans payment notification","status_code":"201","signature_key":"9fa3f9903aee021c2c2632a73b9df41b408241d6aad6cc963d0883b94d5b884c5f33f51bc0b20281960266e0e0d2fa37e5bbea18139b06d3666a319a7583e204","reference_id":"QR1763000299772WryphLNbhx","payment_type":"qris","order_id":"42","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-13 09:33:19","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-13 09:18:19
+    [transaction_status] => pending
+    [transaction_id] => 929c0c76-c107-4bab-a7ad-cbfd1005f6f7
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 9fa3f9903aee021c2c2632a73b9df41b408241d6aad6cc963d0883b94d5b884c5f33f51bc0b20281960266e0e0d2fa37e5bbea18139b06d3666a319a7583e204
+    [reference_id] => QR1763000299772WryphLNbhx
+    [payment_type] => qris
+    [order_id] => 42
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-13 09:33:19
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Extracted Variables
+Array
+(
+    [order_id] => 42
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-13 03:18:20
+    [date_only] => 2025-11-13
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:20] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-13 09:18:19","transaction_status":"settlement","transaction_id":"929c0c76-c107-4bab-a7ad-cbfd1005f6f7","status_message":"midtrans payment notification","status_code":"200","signature_key":"368fd551dc1e410f6319022b2a2a2c1dfa3ae5c08d39914a985cf54dfc6c29127af6b96312758192c91dccf0f02fb6d4f9835fba25a51cc8c68e2ea4d55b7d3e","shopeepay_reference_number":"439219852514011816","settlement_time":"2025-11-13 09:18:37","reference_id":"QR1763000299772WryphLNbhx","payment_type":"qris","order_id":"42","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-13 09:33:19","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-13 09:18:19
+    [transaction_status] => settlement
+    [transaction_id] => 929c0c76-c107-4bab-a7ad-cbfd1005f6f7
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 368fd551dc1e410f6319022b2a2a2c1dfa3ae5c08d39914a985cf54dfc6c29127af6b96312758192c91dccf0f02fb6d4f9835fba25a51cc8c68e2ea4d55b7d3e
+    [shopeepay_reference_number] => 439219852514011816
+    [settlement_time] => 2025-11-13 09:18:37
+    [reference_id] => QR1763000299772WryphLNbhx
+    [payment_type] => qris
+    [order_id] => 42
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-13 09:33:19
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Extracted Variables
+Array
+(
+    [order_id] => 42
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-13 09:18:37
+    [date_only] => 2025-11-13
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Pembayaran inserted, ID: 28
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-13 03:18:38] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-13 09:36:20","transaction_status":"pending","transaction_id":"8f9f289a-cb59-4c95-99b4-859ee70a2f7f","status_message":"midtrans payment notification","status_code":"201","signature_key":"e55234095e292ced1b2aa55cb3a7ec17b20e48895ef10698579b46269f8142d52a019d90bf6c5fe833500162bc0b65c5da829ac03775d05a724a0c8f35d5dfe4","reference_id":"QR1763001380511ephDs7qxcT","payment_type":"qris","order_id":"43","metadata":{},"merchant_id":"G896186318","gross_amount":"900000.00","fraud_status":"accept","expiry_time":"2025-11-13 09:51:20","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-13 09:36:20
+    [transaction_status] => pending
+    [transaction_id] => 8f9f289a-cb59-4c95-99b4-859ee70a2f7f
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => e55234095e292ced1b2aa55cb3a7ec17b20e48895ef10698579b46269f8142d52a019d90bf6c5fe833500162bc0b65c5da829ac03775d05a724a0c8f35d5dfe4
+    [reference_id] => QR1763001380511ephDs7qxcT
+    [payment_type] => qris
+    [order_id] => 43
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 900000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-13 09:51:20
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Extracted Variables
+Array
+(
+    [order_id] => 43
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 900000
+    [settlement_time] => 2025-11-13 03:36:20
+    [date_only] => 2025-11-13
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:20] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] RAW JSON Received:
+{"transaction_type":"on-us","transaction_time":"2025-11-13 09:36:20","transaction_status":"settlement","transaction_id":"8f9f289a-cb59-4c95-99b4-859ee70a2f7f","status_message":"midtrans payment notification","status_code":"200","signature_key":"466c28d7dda0030ccd170369aa26cd8200dc735e74a6e6730b028e1da74af67006be51f62878ac01692a766fa8446809c5581f8b6468da1ac7e95f67eebfe67a","shopeepay_reference_number":"633970805857499416","settlement_time":"2025-11-13 09:36:37","reference_id":"QR1763001380511ephDs7qxcT","payment_type":"qris","order_id":"43","metadata":{},"merchant_id":"G896186318","issuer":"Airpay Shopee","gross_amount":"900000.00","fraud_status":"accept","expiry_time":"2025-11-13 09:51:20","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Parsed Data:
+Array
+(
+    [transaction_type] => on-us
+    [transaction_time] => 2025-11-13 09:36:20
+    [transaction_status] => settlement
+    [transaction_id] => 8f9f289a-cb59-4c95-99b4-859ee70a2f7f
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 466c28d7dda0030ccd170369aa26cd8200dc735e74a6e6730b028e1da74af67006be51f62878ac01692a766fa8446809c5581f8b6468da1ac7e95f67eebfe67a
+    [shopeepay_reference_number] => 633970805857499416
+    [settlement_time] => 2025-11-13 09:36:37
+    [reference_id] => QR1763001380511ephDs7qxcT
+    [payment_type] => qris
+    [order_id] => 43
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Airpay Shopee
+    [gross_amount] => 900000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-13 09:51:20
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Extracted Variables
+Array
+(
+    [order_id] => 43
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 900000
+    [settlement_time] => 2025-11-13 09:36:37
+    [date_only] => 2025-11-13
+)
+
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Tiket updated, affected rows: 2
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Pembayaran inserted, ID: 29
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-13 03:36:37] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-14 13:50:24","transaction_status":"pending","transaction_id":"12237798-8ff3-4a2f-92bf-17f567a2d45f","status_message":"midtrans payment notification","status_code":"201","signature_key":"8ae05fbbbd886fdacd3ef341018ec0d19950cf46d7b8d69e659d1438312b3e3ffd67e3cbe6c9b62e819c2b98bf172b57606bac06175443e3b64cc52150cfafcc","reference_id":"QR1763103024222A3Q4NUq3qc","payment_type":"qris","order_id":"44","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-14 14:05:24","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-14 13:50:24
+    [transaction_status] => pending
+    [transaction_id] => 12237798-8ff3-4a2f-92bf-17f567a2d45f
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 8ae05fbbbd886fdacd3ef341018ec0d19950cf46d7b8d69e659d1438312b3e3ffd67e3cbe6c9b62e819c2b98bf172b57606bac06175443e3b64cc52150cfafcc
+    [reference_id] => QR1763103024222A3Q4NUq3qc
+    [payment_type] => qris
+    [order_id] => 44
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-14 14:05:24
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Extracted Variables
+Array
+(
+    [order_id] => 44
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-14 07:50:25
+    [date_only] => 2025-11-14
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:25] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-14 13:50:24","transaction_status":"settlement","transaction_id":"12237798-8ff3-4a2f-92bf-17f567a2d45f","status_message":"midtrans payment notification","status_code":"200","signature_key":"f8b752fdbdc4e2fc56c61b1404ce486ec97a18829aba87f3dad84980a9f7267001de65959f10d61091f74afae6e7ef065460f7e49c0d9df5449f104b15c1ec6d","shopeepay_reference_number":"010979549581411421","settlement_time":"2025-11-14 13:50:39","reference_id":"QR1763103024222A3Q4NUq3qc","payment_type":"qris","order_id":"44","metadata":{},"merchant_id":"G896186318","issuer":"Gopay","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-14 14:05:24","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-14 13:50:24
+    [transaction_status] => settlement
+    [transaction_id] => 12237798-8ff3-4a2f-92bf-17f567a2d45f
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => f8b752fdbdc4e2fc56c61b1404ce486ec97a18829aba87f3dad84980a9f7267001de65959f10d61091f74afae6e7ef065460f7e49c0d9df5449f104b15c1ec6d
+    [shopeepay_reference_number] => 010979549581411421
+    [settlement_time] => 2025-11-14 13:50:39
+    [reference_id] => QR1763103024222A3Q4NUq3qc
+    [payment_type] => qris
+    [order_id] => 44
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Gopay
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-14 14:05:24
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Extracted Variables
+Array
+(
+    [order_id] => 44
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-14 13:50:39
+    [date_only] => 2025-11-14
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Pembayaran inserted, ID: 30
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-14 07:50:41] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-15 02:06:37","transaction_status":"pending","transaction_id":"d9710b9f-b9fe-45f8-a00e-9f78cf389259","status_message":"midtrans payment notification","status_code":"201","signature_key":"be8c1f6487954cae883b2725669ac2a766d54155de4fcdd0aea1ce1b2e0cb5a647c56a434e88e25d246d476b9d5ef84fde0486e0df9c99fb704eae97624dcfee","reference_id":"QR1763147197972rZxXTRbjjG","payment_type":"qris","order_id":"48","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-15 02:21:37","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-15 02:06:37
+    [transaction_status] => pending
+    [transaction_id] => d9710b9f-b9fe-45f8-a00e-9f78cf389259
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => be8c1f6487954cae883b2725669ac2a766d54155de4fcdd0aea1ce1b2e0cb5a647c56a434e88e25d246d476b9d5ef84fde0486e0df9c99fb704eae97624dcfee
+    [reference_id] => QR1763147197972rZxXTRbjjG
+    [payment_type] => qris
+    [order_id] => 48
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-15 02:21:37
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Extracted Variables
+Array
+(
+    [order_id] => 48
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-14 20:06:39
+    [date_only] => 2025-11-14
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-14 20:06:39] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-15 02:06:37","transaction_status":"settlement","transaction_id":"d9710b9f-b9fe-45f8-a00e-9f78cf389259","status_message":"midtrans payment notification","status_code":"200","signature_key":"a4aa9235c38f9eb5333fafa4346b552d90665f4066ed973b4ebd2038cdba61574d3b8d15ac508870e902a704fc4345fb4c81a61e30e15c447706d36212efd36f","shopeepay_reference_number":"419514756674836762","settlement_time":"2025-11-15 02:07:08","reference_id":"QR1763147197972rZxXTRbjjG","payment_type":"qris","order_id":"48","metadata":{},"merchant_id":"G896186318","issuer":"Gopay","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-15 02:21:37","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-15 02:06:37
+    [transaction_status] => settlement
+    [transaction_id] => d9710b9f-b9fe-45f8-a00e-9f78cf389259
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => a4aa9235c38f9eb5333fafa4346b552d90665f4066ed973b4ebd2038cdba61574d3b8d15ac508870e902a704fc4345fb4c81a61e30e15c447706d36212efd36f
+    [shopeepay_reference_number] => 419514756674836762
+    [settlement_time] => 2025-11-15 02:07:08
+    [reference_id] => QR1763147197972rZxXTRbjjG
+    [payment_type] => qris
+    [order_id] => 48
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Gopay
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-15 02:21:37
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Extracted Variables
+Array
+(
+    [order_id] => 48
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-15 02:07:08
+    [date_only] => 2025-11-15
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Pembayaran inserted, ID: 31
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-14 20:07:10] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-15 02:11:29","transaction_status":"pending","transaction_id":"63ccabca-3e77-441e-baad-a2227003338c","status_message":"midtrans payment notification","status_code":"201","signature_key":"254b98ec41b3897ae573111a50d67851af5d13a8047f5f1ad846d23ed75e6d1b20e26d3577807e7baed45f74938f022173bee275e93c0125e8ece40efabfcc4c","reference_id":"QR1763147489253isRxBHCoYg","payment_type":"qris","order_id":"49","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-15 02:26:29","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-15 02:11:29
+    [transaction_status] => pending
+    [transaction_id] => 63ccabca-3e77-441e-baad-a2227003338c
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 254b98ec41b3897ae573111a50d67851af5d13a8047f5f1ad846d23ed75e6d1b20e26d3577807e7baed45f74938f022173bee275e93c0125e8ece40efabfcc4c
+    [reference_id] => QR1763147489253isRxBHCoYg
+    [payment_type] => qris
+    [order_id] => 49
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-15 02:26:29
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Extracted Variables
+Array
+(
+    [order_id] => 49
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-14 20:11:30
+    [date_only] => 2025-11-14
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:30] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-15 02:11:29","transaction_status":"settlement","transaction_id":"63ccabca-3e77-441e-baad-a2227003338c","status_message":"midtrans payment notification","status_code":"200","signature_key":"2055df5fae64922b1b3d6aa2f4ca1a4bfda7edb6dd519e2c64d3a53170ca47ecb6a1f84c6a6602139c6ecaa8cc7c0c8761236fe4c7b891cedaa4d1f846e617e8","shopeepay_reference_number":"758965429880581858","settlement_time":"2025-11-15 02:11:47","reference_id":"QR1763147489253isRxBHCoYg","payment_type":"qris","order_id":"49","metadata":{},"merchant_id":"G896186318","issuer":"Gopay","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-15 02:26:29","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-15 02:11:29
+    [transaction_status] => settlement
+    [transaction_id] => 63ccabca-3e77-441e-baad-a2227003338c
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => 2055df5fae64922b1b3d6aa2f4ca1a4bfda7edb6dd519e2c64d3a53170ca47ecb6a1f84c6a6602139c6ecaa8cc7c0c8761236fe4c7b891cedaa4d1f846e617e8
+    [shopeepay_reference_number] => 758965429880581858
+    [settlement_time] => 2025-11-15 02:11:47
+    [reference_id] => QR1763147489253isRxBHCoYg
+    [payment_type] => qris
+    [order_id] => 49
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Gopay
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-15 02:26:29
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Extracted Variables
+Array
+(
+    [order_id] => 49
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-15 02:11:47
+    [date_only] => 2025-11-15
+)
+
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Pembayaran inserted, ID: 32
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-14 20:11:49] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-16 16:26:12","transaction_status":"pending","transaction_id":"51b8a84c-7f6d-4c1b-b2ed-285695164940","status_message":"midtrans payment notification","status_code":"201","signature_key":"9947ea7c57c677c841915b000d5cbe1a842bb21bc67f8f6cb6b38bfe29f419203eaf89cabd6f09509fb17a59381e52814631fffb3730fd350d573ef88c623696","reference_id":"QR1763285172440EdeuznRP7n","payment_type":"qris","order_id":"50","metadata":{},"merchant_id":"G896186318","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-16 16:41:12","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-16 16:26:12
+    [transaction_status] => pending
+    [transaction_id] => 51b8a84c-7f6d-4c1b-b2ed-285695164940
+    [status_message] => midtrans payment notification
+    [status_code] => 201
+    [signature_key] => 9947ea7c57c677c841915b000d5cbe1a842bb21bc67f8f6cb6b38bfe29f419203eaf89cabd6f09509fb17a59381e52814631fffb3730fd350d573ef88c623696
+    [reference_id] => QR1763285172440EdeuznRP7n
+    [payment_type] => qris
+    [order_id] => 50
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-16 16:41:12
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Extracted Variables
+Array
+(
+    [order_id] => 50
+    [transaction_status] => pending
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-16 10:26:12
+    [date_only] => 2025-11-16
+)
+
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Payment Success: NO
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Final DB Status: Pending
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Processing FAILED/CANCELLED payment...
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Pemesanan updated to: Pending
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Tiket updated to: Batal
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] Transaction COMMITTED (failure case)
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:12] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] === WEBHOOK DIMULAI ===
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] RAW JSON Received:
+{"transaction_type":"off-us","transaction_time":"2025-11-16 16:26:12","transaction_status":"settlement","transaction_id":"51b8a84c-7f6d-4c1b-b2ed-285695164940","status_message":"midtrans payment notification","status_code":"200","signature_key":"b39ba08802b7c34e1537e89ca9fe3d24283e17011e5139939f61016db8106c1de00b1a6bf6d13bfb8674ddb5f7b4ea3a93d53d4a5e7b9300783de19fb665942b","shopeepay_reference_number":"871525059870865363","settlement_time":"2025-11-16 16:26:29","reference_id":"QR1763285172440EdeuznRP7n","payment_type":"qris","order_id":"50","metadata":{},"merchant_id":"G896186318","issuer":"Gopay","gross_amount":"450000.00","fraud_status":"accept","expiry_time":"2025-11-16 16:41:12","currency":"IDR","acquirer":"airpay shopee"}
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Parsed Data:
+Array
+(
+    [transaction_type] => off-us
+    [transaction_time] => 2025-11-16 16:26:12
+    [transaction_status] => settlement
+    [transaction_id] => 51b8a84c-7f6d-4c1b-b2ed-285695164940
+    [status_message] => midtrans payment notification
+    [status_code] => 200
+    [signature_key] => b39ba08802b7c34e1537e89ca9fe3d24283e17011e5139939f61016db8106c1de00b1a6bf6d13bfb8674ddb5f7b4ea3a93d53d4a5e7b9300783de19fb665942b
+    [shopeepay_reference_number] => 871525059870865363
+    [settlement_time] => 2025-11-16 16:26:29
+    [reference_id] => QR1763285172440EdeuznRP7n
+    [payment_type] => qris
+    [order_id] => 50
+    [metadata] => Array
+        (
+        )
+
+    [merchant_id] => G896186318
+    [issuer] => Gopay
+    [gross_amount] => 450000.00
+    [fraud_status] => accept
+    [expiry_time] => 2025-11-16 16:41:12
+    [currency] => IDR
+    [acquirer] => airpay shopee
+)
+
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Extracted Variables
+Array
+(
+    [order_id] => 50
+    [transaction_status] => settlement
+    [fraud_status] => accept
+    [gross_amount] => 450000
+    [settlement_time] => 2025-11-16 16:26:29
+    [date_only] => 2025-11-16
+)
+
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Payment Success: YES
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Final DB Status: Confirmed
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Transaction dimulai
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Current Status Pemesanan: Pending
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Processing SUCCESSFUL payment...
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Payment exists check: NO
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Updating pemesanan status...
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Pemesanan updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Updating tiket status...
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Tiket updated, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Inserting pembayaran...
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Pembayaran inserted, ID: 33
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Inserting laporan_keuangan_detail tanpa id_laporan...
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Laporan detail inserted, affected rows: 1
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] Transaction COMMITTED successfully
+--------------------------------------------------------------------------------
+[2025-11-16 10:26:29] === WEBHOOK BERHASIL ===
+--------------------------------------------------------------------------------
